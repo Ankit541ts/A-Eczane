@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Derleme dosyaları
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Veritabanı ve yedek dosyaları
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+
+# Geçici dosyalar
+*.log
+*.tmp
+
+# Kişisel ayarlar
+appsettings.Local.json
